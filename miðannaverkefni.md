@@ -1,6 +1,10 @@
 ## [koði](https://github.com/OmarAltabbaa/midannaverefni/blob/master/lcd.ino)
 
 
-## 3D disghin
+## 3D design
 
-### [mynd](https://github.com/OmarAltabbaa/midannaverefni/blob/master/Glorious%20Blad%20(2).stl)
+### [3d design](https://github.com/OmarAltabbaa/midannaverefni/blob/master/Glorious%20Blad%20(2).stl)
+
+## mynd um lóðin 
+
+###
