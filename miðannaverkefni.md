@@ -7,4 +7,4 @@
 
 ## mynd um lóðin 
 
-###
+### ![mund 1](https://github.com/OmarAltabbaa/midannaverefni/blob/master/photo.jpeg)
