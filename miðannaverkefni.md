@@ -1,3 +1,16 @@
+
+### Það fyrsta sem við gerðum var að læra að lóða.
+
+### Eftir þetta fórum við að tengja LCD-skjáinn fyrir lóðin.
+
+### Síðan teiknuðum við aðferð til að setja það með lóðu.
+
+### Eftir þetta fórum við að lóða LCD-skjáinn og alla tengla .
+
+### Eftir þetta var 3D hönnun búin til fyrir Arduino og LCD-skjáinn .
+
+
+
 ## [koði](https://github.com/OmarAltabbaa/midannaverefni/blob/master/lcd.ino)
 
 
